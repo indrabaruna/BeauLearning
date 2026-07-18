@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeauLearning</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>BeauLearning</h1>
+    <p>Upload gambar atau video, dan lihat jadi tampilan utama halaman ini!</p>
+  </header>
+
+  <main>
+    <!-- Di sinilah gambar/video yang di-upload akan ditampilkan besar di tengah -->
+    <section id="media-stage">
+      <p id="empty-message">Belum ada gambar atau video. Yuk upload dulu!</p>
+    </section>
+
+    <form id="upload-form">
+      <input type="file" id="media-input" name="media" accept="image/*,video/*" required />
+      <button type="submit">Upload</button>
+    </form>
+
+    <p id="status-message"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
